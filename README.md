@@ -2,13 +2,15 @@
 
 <br><br>
 
-<pre> ▸ whoami: Full-stack dev 
+<pre>▸ whoami: Full-stack dev 
 ▸ build: REST APIs • Integrations • SaaS 
 ▸ data: SQL modeling • Migrations 
 ▸ security: AuthN/AuthZ • Pentest • LGPD 
 ▸ ship: MVP → production • Perf 
-▸ stack: Python • NestJs • PostgreSQL • VPS/AWS </pre> <br> <img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=2000&pause=1000&color=B8E62E&center=true&vCenter=true&width=500&lines=%5B+DEDSEC+TAKEOVER+%5D+connection+established...;%3E+we+are+dedsec_" height="40" />
-
+▸ stack: Python • NestJs • PostgreSQL • VPS/AWS </pre> <br> 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=22&duration=2000&pause=1000&color=B8E62E&center=true&vCenter=true&width=500&lines=%5B+DEDSEC+TAKEOVER+%5D+connection+established...;%3E+we+are+dedsec_" height="40" />
+</p>
 <br><br>
 
 </div>
