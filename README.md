@@ -2,7 +2,7 @@
 
 <br><br>
 
-<table>
+<table align="center">
   <tr><td><code>role</code></td><td>Full-stack developer</td></tr>
   <tr><td><code>backend</code></td><td>REST APIs • Integrations • SaaS</td></tr>
   <tr><td><code>database</code></td><td>Data modeling • Migrations</td></tr>
